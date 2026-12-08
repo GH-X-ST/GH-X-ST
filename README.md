@@ -93,11 +93,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://github.com/GH-X-ST/PowerPoint-Progress-Indicators"><img src="https://raw.githubusercontent.com/GH-X-ST/PowerPoint-Progress-Indicators/main/docs/assets/cover.png" width="320" alt="PowerPoint Progress Indicators"></a><!--
-  --><a><img src="https://raw.githubusercontent.com/GH-X-ST/GH-X-ST/main/Graphic%20Design/Spacer.svg" width="320" height="1" alt=""></a>
-</p>
-
 <br>
 
 <p align="center">
