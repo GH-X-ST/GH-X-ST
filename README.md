@@ -93,8 +93,6 @@
   </picture>
 </p>
 
-<br>
-
 <p align="center">
 
   <picture>
